@@ -18,6 +18,10 @@ Server = https://github.com/jeremyd2019/msys2-build32/releases/download/repo
 SigLevel = Optional
 ```
 
-Run `pacman -Syu`, taking default answers.  Kill all running msys2 processes.  Restart the shell, run `pacman -S --neeeded vim etc-update`.  Run `EDITOR=vim etc-update`, select /etc/pacman.conf, and merge, selecting `r`ight for everything but the addition of `[build32]` where you have to `eb` (edit both), and put `[build32]` section after `[ucrt64]` and `[clang64]`.  After the merge is completed, select `-5` to update all the mirrorlists.  Then run `pacman -Syu` again, taking default answers.
+Run `pacman -Syu`, taking default answers.  Kill all running msys2 processes.  
+
+Run `msys32\autorebase.bat`.
+
+Restart the shell, run `pacman -S --neeeded vim etc-update`.  Run `EDITOR=vim etc-update`, select /etc/pacman.conf, and merge, selecting `r`ight for everything but the addition of `[build32]` where you have to `eb` (edit both), and put `[build32]` section after `[ucrt64]` and `[clang64]`.  After the merge is completed, select `-5` to update all the mirrorlists.  Then run `pacman -Syu` again, taking default answers.
 
 You should now be ready to go with a fresh msys2 i686 install!
